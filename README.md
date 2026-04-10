@@ -1,143 +1,220 @@
-<!-- ═══════════════ HEADER BANNER ═══════════════ -->
+<!-- ╔══════════════════════════════════════════════════════════════════╗ -->
+<!-- ║          SUJAY CHAKRAVARTI — GitHub Profile README              ║ -->
+<!-- ║          Award-Winning Cyberpunk Terminal Aesthetic              ║ -->
+<!-- ╚══════════════════════════════════════════════════════════════════╝ -->
+
+<!-- ═══════════════ ANIMATED HEADER ═══════════════ -->
 <div align="center">
-  <img src="./assets/banner.png" alt="Sujay Chakravarti — Full Stack Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0f,30:1a0533,60:6C63FF,100:00D4FF&height=300&section=header&text=SUJAY%20CHAKRAVARTI&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=⚡%20Full%20Stack%20Developer%20%7C%20System%20Architect%20%7C%20Code%20Craftsman%20⚡&descAlignY=55&descSize=18&descColor=a78bfa&stroke=6C63FF&strokeWidth=2" width="100%" alt="Header" />
 </div>
 
-<!-- ═══════════════ ANIMATED TYPING ═══════════════ -->
+<!-- ═══════════════ TYPING ANIMATION ═══════════════ -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%F0%9F%91%8B+Hey%2C+I'm+Sujay+Chakravarti;Full+Stack+Developer+%7C+BCA+%40+LPU;Building+the+web%2C+one+pixel+at+a+time+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2500&pause=800&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=120&lines=%3E+Initializing+developer+profile...;%3E+Loading+skill+modules...+%E2%9C%93;%3E+Welcome+to+my+digital+workspace+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
-<!-- ═══════════════ BADGES ROW ═══════════════ -->
+<br/>
+
+<!-- ═══════════════ QUICK LINKS BAR ═══════════════ -->
 <div align="center">
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=sujayraj42&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujay-2oo5/)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sujayraj42.github.io/personal-PORTFOLIO/)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujayraj42)
-  
+  <a href="https://sujayraj42.github.io/personal-PORTFOLIO/">
+    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-6C63FF?style=for-the-badge&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sujay-2oo5/">
+    <img src="https://img.shields.io/badge/💼_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sujayraj42@gmail.com">
+    <img src="https://img.shields.io/badge/📧_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=sujayraj42&style=for-the-badge&color=6C63FF&label=👁️+PROFILE+VIEWS" alt="Profile Views" />
+
 </div>
 
 <br/>
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+<!-- ═══════════════ TERMINAL ABOUT ═══════════════ -->
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> About Me
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujayraj42&layout=donut-vertical&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=a78bfa&ring_color=6C63FF&langs_count=6" width="280" alt="Top Languages" />
 
-```yaml
-name: Sujay Chakravarti
-located_in: Jalandhar, Punjab, India 🇮🇳
-education: BCA (Final Year) @ Lovely Professional University
-role: Full Stack Developer
-status: Open to Internships & Junior Roles
+```js
+// ═══════════════════════════════════════
+// 🔮 sujay.config.js
+// ═══════════════════════════════════════
 
-bio: |
-  I'm a passionate Full Stack Developer and final-year BCA student 
-  who turns ideas into production-ready web applications. From pixel-perfect 
-  frontends to robust backend APIs — I build it all from scratch.
-  
-  Beyond code, I've managed live events for 20,000+ attendees at national 
-  conclaves, proving I can lead, coordinate, and deliver under pressure.
+const developer = {
+    name: "Sujay Chakravarti",
+    title: "Full Stack Developer",
+    location: "Jalandhar, Punjab 🇮🇳",
+    education: "BCA (Final Year) @ LPU",
+    
+    status: "🟢 Open to Internships & Jr. Roles",
+    
+    languages: ["JavaScript", "HTML5", "CSS3", "C", "Python"],
+    
+    frontend: {
+        frameworks: ["Bootstrap 5", "Tailwind CSS", "Ionic"],
+        animations: ["GSAP", "CSS Animations", "Canvas API"],
+        philosophy: "Zero-framework when possible 🎯"
+    },
+    
+    backend: {
+        runtime: "Node.js",
+        framework: "Express.js", 
+        databases: ["MongoDB", "MySQL"],
+        apis: "RESTful Architecture"
+    },
+    
+    tools: ["Git", "VS Code", "Figma", "Chrome DevTools",
+            "npm", "Vercel", "Netlify", "GitHub Actions"],
+    
+    currentlyLearning: ["React.js", "Next.js", "TypeScript"],
+    funFact: "I debug better at 2 AM ☕",
+    
 
-currently_learning: ["React.js", "Next.js", "MongoDB", "TypeScript"]
-fun_fact: "I debug code better at 2 AM ☕"
+};
+
+module.exports = developer;
 ```
 
-<br/>
-
-<!-- ═══════════════ WHAT I'M UP TO ═══════════════ -->
-
-## 🔭 What I'm Working On
-
-- 🚀 Building my **[Personal Portfolio](https://sujayraj42.github.io/personal-PORTFOLIO/)** with zero-framework vanilla JS & particle animations
-- 🧠 Developing **[MindGuard](https://github.com/sujayraj42/mindguard)** — Student Early-Risk Prediction Portal (Capstone Project)
-- 🎮 Creating a **[Real-Time Quiz App](https://github.com/sujayraj42/quizz-app)** with Node.js & MongoDB
-- 📚 Completing **Coursera Certifications** in Web Dev & JavaScript
+<br clear="both"/>
 
 <br/>
 
-<!-- ═══════════════ TECH STACK ═══════════════ -->
+<!-- ═══════════════ WHAT I DO ═══════════════ -->
 
-## 🛠️ Tech Stack & Tools
+<div align="center">
+  
+## `⚡ CURRENT MISSIONS`
+
+</div>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 Active Development
+  
+```yaml
+🚀 Personal Portfolio:
+   Status: "LIVE — Zero-Framework Build"
+   Stack: "Vanilla JS + GSAP + Canvas"
+   Link: sujayraj42.github.io
+
+🧠 MindGuard:
+   Status: "In Development"
+   Type: "Student Risk Prediction Portal"
+   Role: "Capstone Project @ LPU"
+
+🎮 Real-Time Quiz App:
+   Status: "DEPLOYED"
+   Stack: "Node.js + MongoDB + WebSocket"
+   Features: "Real-time scoring engine"
+```
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 Learning Queue
+  
+```yaml
+📚 Currently Mastering:
+   ├── React.js (Component Architecture)
+   ├── Next.js (SSR & Static Gen)
+   ├── TypeScript (Type Safety)
+   └── MongoDB (Advanced Aggregation)
+
+🎯 2026 Goals:
+   ├── Land Full Stack Internship
+   ├── Contribute to Open Source
+   ├── Build 3 Production Apps
+   └── Master System Design Basics
+
+☕ Fun Stats:
+   ├── Bugs Fixed: "∞ (and counting)"
+   ├── Coffee Consumed: "☕☕☕☕☕"
+   └── Best Debug Time: "2:00 AM"
+```
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ═══════════════ TECH ARSENAL ═══════════════ -->
 
 <div align="center">
 
-### 💻 Languages
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## `🛡️ TECH ARSENAL`
 
-### 🎨 Frontend & Frameworks
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+<br/>
 
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<!-- Languages -->
+<img src="https://skillicons.dev/icons?i=html,css,js,c,py&theme=dark&perline=10" alt="Languages" />
 
-### 🧰 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+<br/><br/>
+
+<!-- Frameworks & Libraries -->
+<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,nodejs,express,mongodb,mysql&theme=dark&perline=10" alt="Frameworks" />
+
+<br/><br/>
+
+<!-- Tools -->
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,netlify,vercel,npm&theme=dark&perline=10" alt="Tools" />
 
 </div>
 
 <br/>
 
-<!-- ═══════════════ GITHUB STATS ═══════════════ -->
-
-## 📊 GitHub Analytics
+<!-- ═══════════════ GITHUB ANALYTICS DASHBOARD ═══════════════ -->
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sujayraj42&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9&ring_color=6C63FF" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sujayraj42&theme=tokyonight&hide_border=true&background=0D1117&stroke=6C63FF&ring=6C63FF&fire=FF6584&currStreakLabel=6C63FF" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujayraj42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
+  
+## `📊 PERFORMANCE ANALYTICS`
 
 <br/>
 
-<!-- ═══════════════ CONTRIBUTION GRAPH ═══════════════ -->
+<!-- Stats + Streak Side by Side -->
+<a href="https://github.com/sujayraj42">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sujayraj42&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&text_color=C9D1D9&ring_color=6C63FF&include_all_commits=true&count_private=true&custom_title=⚡%20GitHub%20Stats" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/sujayraj42">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=sujayraj42&theme=midnight-purple&hide_border=true&background=0D1117&stroke=6C63FF&ring=6C63FF&fire=FF6584&currStreakLabel=6C63FF&sideLabels=a78bfa&dates=C9D1D9" alt="GitHub Streak" />
+</a>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sujayraj42&bg_color=0D1117&color=6C63FF&line=6C63FF&point=FF6584&area=true&area_color=6C63FF&hide_border=true" alt="Contribution Graph" width="98%" />
+<br/><br/>
+
+<!-- Contribution Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sujayraj42&bg_color=0D1117&color=6C63FF&line=00D4FF&point=FF6584&area=true&area_color=6C63FF22&hide_border=true&custom_title=📈%20Contribution%20Timeline" width="98%" alt="Contribution Graph" />
+
 </div>
 
 <br/>
 
 <!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
 
-## 🏆 Featured Projects
+<div align="center">
+  
+## `🏆 FLAGSHIP PROJECTS`
+
+</div>
 
 <div align="center">
 
 <a href="https://github.com/sujayraj42/personal-PORTFOLIO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=personal-PORTFOLIO&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=personal-PORTFOLIO&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&description_lines_count=2" alt="Portfolio" />
 </a>
 <a href="https://github.com/sujayraj42/mindguard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=mindguard&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=mindguard&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&description_lines_count=2" alt="MindGuard" />
 </a>
 <a href="https://github.com/sujayraj42/quizz-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=quizz-app&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=quizz-app&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&description_lines_count=2" alt="Quiz App" />
 </a>
-<a href="https://github.com/sujayraj42/portfolio-2026">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=portfolio-2026&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF" />
+<a href="https://github.com/sujayraj42/sujayraj42">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sujayraj42&repo=sujayraj42&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=00D4FF&description_lines_count=2" alt="Profile README" />
 </a>
 
 </div>
@@ -146,87 +223,159 @@ fun_fact: "I debug code better at 2 AM ☕"
 
 <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
 
-## 📜 Certifications
-
-| 🏅 Certificate | 🏫 Issuer | 🔗 Verify |
-|:--|:--|:--|
-| **Introduction to Web Development** | UC Davis via Coursera | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/MNQQHK6QJ1SO) |
-| **Technical Support Fundamentals** | Google via Coursera | [Verify ↗](https://www.coursera.org/account/accomplishments/verify/5EFFZDVAOXU6) |
-| **Interactivity with JavaScript** | University of Michigan via Coursera | [View ↗](https://www.coursera.org/learn/javascript) |
-| **C for Everyone: Programming Fundamentals** | UC Santa Cruz via Coursera | [View ↗](https://www.coursera.org/learn/c-for-everyone) |
-| **Student Volunteer Recognition** | Lovely Professional University | — |
-
-<br/>
-
-<!-- ═══════════════ LEADERSHIP & EVENTS ═══════════════ -->
-
-## 🎤 Leadership & Events
-
 <div align="center">
 
-> 🎯 **20,000+ attendees** across **4 national-level events** | **50+ volunteers** managed | **639+ LinkedIn reactions**
+## `📜 VERIFIED CREDENTIALS`
 
 </div>
 
-| 🎪 Event | 👤 Role | 🌟 Highlights |
-|:--|:--|:--|
-| **8th Chhatra Sansad India Conclave** | Stage Manager | 20K+ attendees · Speakers: ISRO Chairman, Smriti Irani |
-| **International Women's Day** | Stage Manager | Coordinated VIP & panelist operations |
-| **Youth Talk ft. Gaurav Taneja** | Stage Manager | Full stage production & felicitation |
-| **Gita Olympiad Prize Distribution** | Event Lead | Volunteer deployment & guest handling |
+<div align="center">
+<table>
+<tr>
+<th>🏅 Certification</th>
+<th>🏫 Issuer</th>
+<th>🔑 Credential ID</th>
+<th>🔗 Verify</th>
+</tr>
+<tr>
+<td><b>Introduction to Web Development</b></td>
+<td>UC Davis via Coursera</td>
+<td><code>MNQQHK6QJ1SO</code></td>
+<td><a href="https://www.coursera.org/account/accomplishments/verify/MNQQHK6QJ1SO">✅ Verify</a></td>
+</tr>
+<tr>
+<td><b>Technical Support Fundamentals</b></td>
+<td>Google via Coursera</td>
+<td><code>5EFFZDVAOXU6</code></td>
+<td><a href="https://www.coursera.org/account/accomplishments/verify/5EFFZDVAOXU6">✅ Verify</a></td>
+</tr>
+<tr>
+<td><b>Interactivity with JavaScript</b></td>
+<td>Univ. of Michigan via Coursera</td>
+<td><code>In Progress</code></td>
+<td><a href="https://www.coursera.org/learn/javascript">🔗 View</a></td>
+</tr>
+<tr>
+<td><b>C for Everyone: Programming Fundamentals</b></td>
+<td>UC Santa Cruz via Coursera</td>
+<td><code>In Progress</code></td>
+<td><a href="https://www.coursera.org/learn/c-for-everyone">🔗 View</a></td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+<!-- ═══════════════ LEADERSHIP ═══════════════ -->
+
+<div align="center">
+
+## `🎤 LEADERSHIP & IMPACT`
+
+</div>
+
+<div align="center">
+
+> ### 🏟️ **20,000+** Attendees · **4** National Events · **50+** Volunteers Managed · **639+** LinkedIn Reactions
+
+</div>
+
+<table align="center">
+<tr>
+<td width="25%" align="center">
+  
+**🎯 8th Chhatra Sansad**
+<br/>
+India Conclave
+<br/>
+`Stage Manager`
+<br/>
+<sub>20K+ attendees</sub>
+<br/>
+<sub>ISRO Chairman · Smriti Irani</sub>
+
+</td>
+<td width="25%" align="center">
+
+**🌸 International**
+<br/>
+Women's Day
+<br/>
+`Stage Manager`
+<br/>
+<sub>VIP & panelist ops</sub>
+<br/>
+<sub>Full coordination</sub>
+
+</td>
+<td width="25%" align="center">
+
+**🎙️ Youth Talk**
+<br/>
+ft. Gaurav Taneja
+<br/>
+`Stage Manager`
+<br/>
+<sub>Stage production</sub>
+<br/>
+<sub>Full felicitation</sub>
+
+</td>
+<td width="25%" align="center">
+
+**📖 Gita Olympiad**
+<br/>
+Prize Distribution
+<br/>
+`Event Lead`
+<br/>
+<sub>Volunteer deployment</sub>
+<br/>
+<sub>Guest handling</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <!-- ═══════════════ EDUCATION ═══════════════ -->
 
-## 🎓 Education
+<div align="center">
+
+## `🎓 EDUCATION`
 
 ```
-🎓 BCA (Bachelor of Computer Applications)  ─────  2023 - Present
-   Lovely Professional University, Phagwara, Punjab
-   Specializing in Full Stack Web Development
-
-📜 Advance Diploma in Computer Application  ──────  2022 - 2023
-   Parmar Commercial Institute
-   Distinction — 83.75%
-
-🏫 Class XII (CBSE - Science)  ────────────────────  2022
-   D.Y. Patil Pushpalata Patil International School
-
-🏫 Class X (CBSE)  ───────────────────────────────   2020
-   New Era High School
+  ╔═══════════════════════════════════════════════════════════════╗
+  ║                                                               ║
+  ║  🎓  BCA (Bachelor of Computer Applications)     2023 - 2026  ║
+  ║      Lovely Professional University, Punjab                   ║
+  ║      → Full Stack Web Development                             ║
+  ║                                                               ║
+  ║  📜  Advance Diploma in Computer Application     2022 - 2023  ║
+  ║      Parmar Commercial Institute                              ║
+  ║      → Distinction — 83.75%                                   ║
+  ║                                                               ║
+  ║  🏫  Class XII (CBSE — Science)                        2022   ║
+  ║      D.Y. Patil Pushpalata Patil Intl. School                 ║
+  ║                                                               ║
+  ║  🏫  Class X (CBSE)                                    2020   ║
+  ║      New Era High School                                      ║
+  ║                                                               ║
+  ╚═══════════════════════════════════════════════════════════════╝
 ```
+
+</div>
 
 <br/>
 
 <!-- ═══════════════ GITHUB TROPHIES ═══════════════ -->
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sujayraj42&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=15" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<!-- ═══════════════ CONNECT WITH ME ═══════════════ -->
-
-## 🤝 Let's Connect!
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujay-2oo5/)
-[![Portfolio](https://img.shields.io/badge/My_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sujayraj42.github.io/personal-PORTFOLIO/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sujayraj42)
+## `🏆 ACHIEVEMENT TROPHIES`
 
-</div>
-
-<div align="center">
-  
-  ### 💼 Open to Work — Full Stack / Frontend Developer Roles
-  
-  *I'm currently seeking internships and junior developer positions.*  
-  *Feel free to reach out for collaborations or opportunities!*
+<img src="https://github-profile-trophy.vercel.app/?username=sujayraj42&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 
 </div>
 
@@ -235,21 +384,75 @@ fun_fact: "I debug code better at 2 AM ☕"
 <!-- ═══════════════ SNAKE ANIMATION ═══════════════ -->
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake-dark.svg" />
-  </picture>
+
+## `🐍 CONTRIBUTION SNAKE`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake.svg" />
+  <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/sujayraj42/sujayraj42/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ═══════════════ CONNECT CTA ═══════════════ -->
+
+<div align="center">
+
+## `🤝 LET'S BUILD SOMETHING AMAZING`
+
+<br/>
+
+```
+ ╔═══════════════════════════════════════════════════════════╗
+ ║                                                           ║
+ ║   💼  Open to Work — Full Stack / Frontend Developer      ║
+ ║                                                           ║
+ ║   Currently seeking internships and junior developer      ║
+ ║   positions. Let's connect and create something great!    ║
+ ║                                                           ║
+ ╚═══════════════════════════════════════════════════════════╝
+```
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sujay-2oo5/">
+  <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://sujayraj42.github.io/personal-PORTFOLIO/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://github.com/sujayraj42">
+  <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=midnight-purple&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%E2%80%99s%20bad.&author=Cory%20House" alt="Dev Quote" />
+
 </div>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
 
+<br/>
+
 <div align="center">
   
   ---
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:6C63FF,100:00D4FF&height=120&section=footer" width="100%" alt="Footer" />
+
+  <sub>
+    ⚡ Crafted with passion by <a href="https://github.com/sujayraj42">@sujayraj42</a> · 
+    Made with 💜 and lots of ☕
+  </sub>
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer" width="100%" />
+  <br/>
   
-  **⭐ If you like my work, consider giving a star to my repos!**
+  <sub>
+    <i>⭐ If you found my profile interesting, consider starring my repos!</i>
+  </sub>
 
 </div>
